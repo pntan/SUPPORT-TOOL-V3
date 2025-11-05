@@ -1,0 +1,77 @@
+body
+	background: crimson
+
+	.tp-container *
+		padding: 0
+		margin: 0
+		padding: 0
+		user-select: none
+
+	.tp-container
+		width: auto
+		max-width: 30vw
+		height: auto
+		min-height: 70vh
+		max-height: 90vh
+		background: rgba(255, 255, 255, 0.8)
+		border: 2px solid black
+		padding: 1vh 1vw
+		border-radius: 30px
+		aspect-ratio: 9 / 16
+		display: fixed
+		overflow: hidden
+		backdrop-filter: blur(15px)
+
+		.tp-header
+			width: 100%
+			display: flex
+			justify-content: space-between
+			align-items: center
+
+			.theme-mode-toggle
+				display: flex
+				align-items: center
+				cursor: pointer
+				cursor: pointer
+				position: relative
+
+				.toggle-button
+					width: 50%
+					height: 100%
+					background: crimson
+					position: absolute
+					z-index: -1
+					padding: 0 1vw			
+					transition: 0.5s
+					left: 0
+
+				input[type="radio"]
+					display: none
+
+					&:checked
+						&[id="dark-mode"] ~ .toggle-button
+							left: 50%
+
+				.theme-label
+					width: auto
+					height: auto
+					background: #fff
+
+					label
+						width: auto
+						height: auto
+						padding: 0.5vh 1vw
+
+						&
+
+					&.active
+						background: transparent
+						color: #fff
+
+					&:first-child
+						border-top-left-radius: 15px
+						border-bottom-left-radius: 15px
+
+					&:last-child
+						border-top-right-radius: 15px
+						border-bottom-right-radius: 15px
